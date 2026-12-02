@@ -175,6 +175,7 @@ export const PORTFOLIO_DATA = {
       company: "Independent Project",
       role: "Full-Stack MERN Developer",
       image: "/ticketstream-preview.png",
+      liveUrl: "https://ticketstream-mern.onrender.com",
       tech: [
         "MongoDB",
         "Express.js",
