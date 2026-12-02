@@ -21,20 +21,23 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Sayan Dutta | MERN Stack & Next.js Developer",
+  title: "Sayan Dutta | Full-Stack Developer — MERN, Next.js & Backend Engineering",
   description:
-    "Portfolio of Sayan Dutta, MERN Stack & Next.js Developer with 4+ years building enterprise CRMs, AI-driven applications, real-time dashboards, and high-performance web systems.",
+    "Portfolio of Sayan Dutta, Full-Stack Developer with 4+ years building web applications across enterprise, travel, healthcare, real-estate, and productivity domains using React.js, Next.js, Node.js, Express.js, and MongoDB.",
   keywords: [
     "Sayan Dutta",
+    "Full-Stack Developer",
     "MERN Stack Developer",
     "Next.js Developer",
     "React.js",
     "Node.js",
     "Express.js",
     "MongoDB",
+    "PostgreSQL",
+    "Prisma ORM",
+    "Docker",
+    "Redis",
     "TypeScript",
-    "Frontend Engineer",
-    "Full Stack Engineer",
     "Kolkata",
     "Portfolio",
   ],

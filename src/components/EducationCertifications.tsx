@@ -113,6 +113,36 @@ export default function EducationCertifications() {
 
         </div>
 
+        {/* Backend, Cloud & Architecture Learning */}
+        <div className="max-w-5xl mx-auto mt-8 sm:mt-10 rounded-3xl glass-panel-interactive border border-white/[0.08] p-5 sm:p-8">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-white/[0.06]">
+            <div className="flex items-center gap-2.5">
+              <div className="p-2 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-indigo-400">
+                <BookOpen className="w-4 h-4" />
+              </div>
+              <h3 className="text-base sm:text-lg font-bold text-white">
+                {PORTFOLIO_DATA.learningFocus.title}
+              </h3>
+            </div>
+            <span className="px-2.5 py-1 rounded-full text-[11px] font-mono text-indigo-300 bg-indigo-500/10 border border-indigo-500/20 self-start sm:self-auto">
+              Continuous Upskilling
+            </span>
+          </div>
+
+          <ul className="space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            {PORTFOLIO_DATA.learningFocus.items.map((item, idx) => (
+              <li key={idx} className="flex items-start gap-2.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 mt-2 shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-4 pt-3 border-t border-white/[0.06] text-[11px] sm:text-xs font-mono text-slate-400 italic">
+            {PORTFOLIO_DATA.learningFocus.disclaimer}
+          </p>
+        </div>
+
       </div>
     </section>
   );

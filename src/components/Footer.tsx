@@ -26,7 +26,7 @@ export default function Footer() {
                 {PORTFOLIO_DATA.personal.name}
               </span>
               <span className="text-[11px] text-slate-400 font-mono">
-                MERN Stack & Next.js Engineer • Kolkata, India
+                Full-Stack Developer • Kolkata, India
               </span>
             </div>
           </div>

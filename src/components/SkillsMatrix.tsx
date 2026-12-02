@@ -27,7 +27,8 @@ import {
   Package,
   BarChart3,
   CheckCircle2,
-  Sparkles
+  Sparkles,
+  BookOpen
 } from "lucide-react";
 
 export default function SkillsMatrix() {
@@ -58,6 +59,7 @@ export default function SkillsMatrix() {
     GitBranch: <GitBranch className="w-5 h-5 text-amber-400" />,
     Package: <Package className="w-5 h-5 text-indigo-400" />,
     BarChart3: <BarChart3 className="w-5 h-5 text-orange-400" />,
+    Sparkles: <Sparkles className="w-5 h-5 text-purple-400" />,
   };
 
   const currentCategory = PORTFOLIO_DATA.skills[activeCategoryIndex];
@@ -112,7 +114,7 @@ export default function SkillsMatrix() {
             </div>
             <div className="flex items-center gap-2 text-xs font-mono text-cyan-400 self-start sm:self-auto">
               <Sparkles className="w-4 h-4" />
-              <span>{currentCategory.skills.length} Core Technologies</span>
+              <span>{currentCategory.skills.length} Technologies</span>
             </div>
           </div>
 
@@ -147,10 +149,17 @@ export default function SkillsMatrix() {
                   </p>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-white/[0.06] flex items-center gap-1.5 text-[11px] font-mono text-emerald-400">
-                  <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>Production Verified</span>
-                </div>
+                {skill.status === "Practical Study" ? (
+                  <div className="mt-4 pt-3 border-t border-white/[0.06] flex items-center gap-1.5 text-[11px] font-mono text-indigo-400">
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>Practical Study</span>
+                  </div>
+                ) : (
+                  <div className="mt-4 pt-3 border-t border-white/[0.06] flex items-center gap-1.5 text-[11px] font-mono text-emerald-400">
+                    <CheckCircle2 className="w-3.5 h-3.5" />
+                    <span>Production Verified</span>
+                  </div>
+                )}
               </div>
             ))}
           </div>

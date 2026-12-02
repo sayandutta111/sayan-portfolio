@@ -39,21 +39,28 @@ export interface SkillCategory {
     experience: string;
     icon: string;
     highlight: string;
+    status?: "Production Verified" | "Practical Study";
   }[];
+}
+
+export interface LearningFocus {
+  title: string;
+  disclaimer: string;
+  items: string[];
 }
 
 export const PORTFOLIO_DATA = {
   personal: {
     name: "Sayan Dutta",
-    title: "MERN Stack & Next.js Developer",
+    title: "Full-Stack Developer / Backend-Focused Engineering",
     experienceYears: "4+",
     email: "sayandutta83@gmail.com",
     phone: "+91 8906367874",
     location: "Kolkata, India",
-    availability: "Available for MERN & Full-Stack Roles (Remote / Hybrid / On-site)",
-    bio: "MERN Stack & Next.js Developer with 4+ years of expertise architecting high-performance web applications, scalable enterprise CRMs, real-time dashboards, and AI-powered interfaces. Proficient in bridging complex frontend UI design with resilient Node.js backends, secure NextAuth/JWT workflows, and optimized state management.",
+    availability: "Available for Full-Stack & Backend-Focused Roles (Remote / Hybrid / On-site)",
+    bio: "Full-Stack Developer with 4+ years of experience building web applications and business workflows across enterprise, travel, healthcare, real-estate, and productivity domains. Experienced in React.js, Next.js, JavaScript, Node.js, Express.js, MongoDB, REST API integration, authentication, and role-based access control—while developing backend, cloud, and architecture skills through practical learning in PostgreSQL, Prisma ORM, Docker, Redis, Kafka, RabbitMQ, AWS, system design, microservices, and Generative AI.",
     social: {
-      github: "https://github.com",
+      github: "https://github.com/sayandutta111",
       linkedin: "https://linkedin.com",
       email: "mailto:sayandutta83@gmail.com",
       phone: "tel:+918906367874",
@@ -61,63 +68,69 @@ export const PORTFOLIO_DATA = {
     stats: [
       { label: "Years of Experience", value: "4+" },
       { label: "Production Systems", value: "10+" },
-      { label: "Core Technologies", value: "MERN" },
+      { label: "Core Stack", value: "MERN+" },
       { label: "Code Quality & Uptime", value: "99.9%" },
     ],
   },
 
   skills: [
     {
-      category: "Frontend Excellence",
-      description: "Modern component architectures, SSR/SSG rendering, and design systems",
+      category: "Frontend Engineering",
+      description: "Modern component architectures, SSR/SSG rendering, and responsive UI systems",
       skills: [
-        { name: "Next.js (App Router)", level: "Advanced", experience: "3+ yrs", icon: "Globe", highlight: "Server Components, API Routes, SSR, Turbopack" },
-        { name: "React.js", level: "Expert", experience: "4+ yrs", icon: "Code2", highlight: "Custom hooks, component lifecycle, virtual DOM" },
-        { name: "TypeScript", level: "Advanced", experience: "3+ yrs", icon: "FileCode2", highlight: "Strict type safety, generics, interfaces" },
-        { name: "Tailwind CSS", level: "Advanced", experience: "3+ yrs", icon: "Palette", highlight: "Design tokens, responsive layouts, glassmorphism" },
-        { name: "HTML5 & CSS3", level: "Expert", experience: "4+ yrs", icon: "Layout", highlight: "Semantic markup, CSS Grid, Flexbox, Animations" },
-        { name: "Angular", level: "Intermediate", experience: "1 yr", icon: "Layers", highlight: "RxJS, Dependency Injection, Services, Modules" },
+        { name: "React.js", level: "Expert", experience: "4+ yrs", icon: "Code2", highlight: "Custom hooks, reusable components, SPA & dashboard architecture" },
+        { name: "Next.js (App Router)", level: "Advanced", experience: "3+ yrs", icon: "Globe", highlight: "SSR, lazy loading, API Routes, Server Components" },
+        { name: "JavaScript (ES6+)", level: "Expert", experience: "4+ yrs", icon: "Zap", highlight: "Async/await, closures, modular patterns, functional helpers" },
+        { name: "TypeScript", level: "Advanced", experience: "3+ yrs", icon: "FileCode2", highlight: "Strict type safety, generics, shared API & UI contracts" },
+        { name: "HTML5 & CSS3", level: "Expert", experience: "4+ yrs", icon: "Layout", highlight: "Semantic markup, CSS Grid, Flexbox, responsive interfaces" },
+        { name: "Tailwind CSS", level: "Advanced", experience: "3+ yrs", icon: "Palette", highlight: "Design systems, responsive layouts, accessible dark UI" },
+        { name: "Angular", level: "Intermediate", experience: "1 yr", icon: "Layers", highlight: "RxJS streams, Dependency Injection, Services, Modules" },
       ],
     },
     {
-      category: "Backend & Cloud Architecture",
-      description: "Scalable REST APIs, role-based authentication, and serverless workflows",
+      category: "Backend, Auth & Architecture",
+      description: "REST APIs, role-based access control, and system design foundations",
       skills: [
-        { name: "Node.js", level: "Advanced", experience: "4+ yrs", icon: "Server", highlight: "Event loop, asynchronous IO, microservices" },
-        { name: "Express.js", level: "Advanced", experience: "4+ yrs", icon: "Cpu", highlight: "Middleware chains, RESTful controllers, routing" },
-        { name: "Next.js API Routes", level: "Advanced", experience: "3+ yrs", icon: "Workflow", highlight: "Edge functions, request handlers, server actions" },
-        { name: "JWT & NextAuth", level: "Expert", experience: "3+ yrs", icon: "ShieldCheck", highlight: "Role-based access control (RBAC), secure sessions" },
-        { name: "REST APIs", level: "Expert", experience: "4+ yrs", icon: "Network", highlight: "API design, versioning, serialization, security" },
+        { name: "Node.js", level: "Advanced", experience: "4+ yrs", icon: "Server", highlight: "Asynchronous I/O, streams, API services, CRUD pipelines" },
+        { name: "Express.js", level: "Advanced", experience: "4+ yrs", icon: "Cpu", highlight: "API structuring, middleware chains, validation & routing" },
+        { name: "REST APIs & API Design", level: "Expert", experience: "4+ yrs", icon: "Network", highlight: "Resource design, pagination, filtering, error handling" },
+        { name: "Next.js API Routes", level: "Advanced", experience: "3+ yrs", icon: "Workflow", highlight: "Server handlers, BFF orchestration, session integration" },
+        { name: "JWT, NextAuth & RBAC", level: "Expert", experience: "3+ yrs", icon: "ShieldCheck", highlight: "Authentication, authorization & multi-tier role permissions" },
+        { name: "System Design & Microservices", level: "Fundamentals", experience: "Study", icon: "Boxes", highlight: "Scalability trade-offs, microservices & API architecture concepts", status: "Practical Study" },
+        { name: "Generative AI Concepts", level: "Fundamentals", experience: "Study", icon: "Sparkles", highlight: "Streaming LLM interfaces & Generative AI integration patterns", status: "Practical Study" },
       ],
     },
     {
-      category: "Database & Data Modeling",
-      description: "High-throughput database design, indexing, and aggregations",
+      category: "Databases, ORM & Messaging",
+      description: "Production NoSQL pipelines paired with relational & messaging study",
       skills: [
-        { name: "MongoDB", level: "Advanced", experience: "4+ yrs", icon: "Database", highlight: "Schema design, aggregation pipelines, indexing" },
-        { name: "Mongoose", level: "Advanced", experience: "4+ yrs", icon: "Boxes", highlight: "Data modeling, validation hooks, population" },
+        { name: "MongoDB & Mongoose", level: "Advanced", experience: "4+ yrs", icon: "Database", highlight: "Schema design, indexing, aggregation pipelines & bulkWrite" },
+        { name: "PostgreSQL & SQL", level: "Fundamentals", experience: "Study", icon: "Database", highlight: "Schema modelling, relations, transactions & database constraints", status: "Practical Study" },
+        { name: "Prisma ORM", level: "Fundamentals", experience: "Study", icon: "Boxes", highlight: "Relational schemas, typed CRUD queries, transactions & relations", status: "Practical Study" },
+        { name: "Redis", level: "Fundamentals", experience: "Study", icon: "Zap", highlight: "Caching workflows, TTL concepts & session storage", status: "Practical Study" },
+        { name: "Apache Kafka & RabbitMQ", level: "Fundamentals", experience: "Study", icon: "Workflow", highlight: "Asynchronous messaging concepts & event-driven patterns", status: "Practical Study" },
       ],
     },
     {
-      category: "State Management & Forms",
-      description: "Predictable client state, reactive data fetching, and high-performance validation",
+      category: "State & Libraries",
+      description: "Predictable client state, data fetching, caching, and dynamic form validation",
       skills: [
-        { name: "Zustand", level: "Expert", experience: "2+ yrs", icon: "Zap", highlight: "Minimal boilerplate, transient updates, slices" },
-        { name: "Redux & Redux-Saga", level: "Advanced", experience: "3+ yrs", icon: "RefreshCw", highlight: "Predictable state container, generators, side-effects" },
-        { name: "SWR & Axios", level: "Advanced", experience: "3+ yrs", icon: "DownloadCloud", highlight: "Stale-while-revalidate, caching, interceptors" },
-        { name: "React Hook Form", level: "Advanced", experience: "3+ yrs", icon: "CheckSquare", highlight: "Uncontrolled components, dynamic schema validation" },
-        { name: "RxJS", level: "Intermediate", experience: "1 yr", icon: "Activity", highlight: "Observables, streams, reactive pipelines" },
+        { name: "Zustand", level: "Expert", experience: "2+ yrs", icon: "Zap", highlight: "Modular stores, transient updates, clean state synchronization" },
+        { name: "Redux & Redux-Saga", level: "Advanced", experience: "3+ yrs", icon: "RefreshCw", highlight: "Predictable state container, generator-based side-effect handling" },
+        { name: "React Hook Form", level: "Advanced", experience: "3+ yrs", icon: "CheckSquare", highlight: "Dynamic forms, uncontrolled performance & schema validation" },
+        { name: "SWR & Axios", level: "Advanced", experience: "3+ yrs", icon: "DownloadCloud", highlight: "Stale-while-revalidate caching, interceptors & API clients" },
+        { name: "Webpack & RxJS", level: "Advanced", experience: "3+ yrs", icon: "Activity", highlight: "Module bundling, code splitting & reactive observable pipelines" },
       ],
     },
     {
-      category: "Integrations & Tooling",
-      description: "Payment gateways, video streaming, version control, and CI/CD pipelines",
+      category: "Cloud, DevOps & Integrations",
+      description: "Cloud & container fundamentals alongside production third-party SDKs",
       skills: [
-        { name: "Razorpay Gateway", level: "Advanced", experience: "1 yr", icon: "CreditCard", highlight: "Webhooks, signature verification, checkouts" },
-        { name: "Zoom Video SDK", level: "Proficient", experience: "1 yr", icon: "Video", highlight: "Live tele-consultation video streaming" },
-        { name: "Git, GitHub & GitLab", level: "Expert", experience: "4+ yrs", icon: "GitBranch", highlight: "Branching strategies, PR reviews, CI workflows" },
-        { name: "Webpack & Vite", level: "Advanced", experience: "3+ yrs", icon: "Package", highlight: "Bundling, code splitting, asset optimization" },
-        { name: "Google Analytics & GTM", level: "Advanced", experience: "2+ yrs", icon: "BarChart3", highlight: "Custom event tracking, conversion funnels" },
+        { name: "Git, GitHub & GitLab", level: "Expert", experience: "4+ yrs", icon: "GitBranch", highlight: "Branching strategies, code reviews, release & CI workflows" },
+        { name: "Docker & Docker Compose", level: "Fundamentals", experience: "Study", icon: "Package", highlight: "Containerized dev environments & multi-service orchestration", status: "Practical Study" },
+        { name: "AWS Fundamentals", level: "Fundamentals", experience: "Study", icon: "Globe", highlight: "Core cloud computing, storage & deployment architecture concepts", status: "Practical Study" },
+        { name: "Razorpay & Zoom Video SDK", level: "Advanced", experience: "1 yr", icon: "CreditCard", highlight: "Payment checkout webhooks & live tele-consultation video flows" },
+        { name: "Google Analytics & GTM", level: "Advanced", experience: "2+ yrs", icon: "BarChart3", highlight: "Custom event tracking, analytics & conversion funnels" },
       ],
     },
   ] as SkillCategory[],
@@ -468,13 +481,13 @@ export const PORTFOLIO_DATA = {
       location: "Kolkata, India",
       type: "Full-Time",
       description:
-        "Spearheaded frontend and full-stack development for enterprise CRMs, AI chat engines, visitor management systems, health trackers, and high-traffic booking platforms.",
+        "Developed and maintained applications across enterprise, travel, healthcare, real-estate, and productivity domains across React.js, Next.js, and Node.js layers.",
       highlights: [
-        "Architected an enterprise multi-module CRM managing thousands of corporate assets, employee attendance, and timesheet records with role-based access control.",
-        "Engineered a high-performance conversational AI web application featuring typewriter-style markdown streaming and duplicate-proof Zustand state synchronization.",
-        "Constructed an enterprise Visitor Management System leveraging NextAuth for secure credential verification and SWR for real-time client state revalidation.",
-        "Developed a health & nutrition calculation engine with optimistic UI updates and live caloric computation.",
-        "Integrated Razorpay payment gateways and Zoom Video SDK for a telehealth and therapy web platform.",
+        "Developed and maintained web applications across enterprise, travel, healthcare, real-estate, and productivity domains.",
+        "Worked across React.js, Next.js, and Node.js layers, integrating REST APIs and supporting CRUD workflows, authentication, authorization, and form validation.",
+        "Built reusable components, dynamic forms, dashboards, data tables, pagination, filtering, and role-based interfaces across CRM, visitor management, nutrition, and booking systems.",
+        "Implemented JWT/NextAuth authentication flows, client-side state management (Zustand, SWR, Redux), data fetching, and frontend performance improvements including SSR and lazy loading.",
+        "Integrated third-party services including Razorpay payment checkouts, Zoom Video SDK tele-consultations, Google Analytics, and Google Tag Manager.",
       ],
       techStack: [
         "Next.js",
@@ -483,19 +496,21 @@ export const PORTFOLIO_DATA = {
         "Express.js",
         "MongoDB",
         "TypeScript",
-        "JavaScript",
+        "JavaScript (ES6+)",
         "NextAuth",
         "JWT",
+        "RBAC",
         "Zustand",
         "SWR",
         "React Hook Form",
         "REST APIs",
       ],
       projectsWorkedOn: [
-        "Enterprise CRM",
-        "Visitor Management System",
-        "Nutrition & Calorie Suite",
-        "Conversational AI Engine",
+        "Enterprise CRM / E-Office",
+        "Enterprise Visitor Management System",
+        "Nutrition & Calorie Tracker",
+        "Conversational AI Interface",
+        "Issue Management System",
         "Global Travel Platform",
         "Tour & Experience Engine",
         "Real Estate Marketplace",
@@ -550,4 +565,16 @@ export const PORTFOLIO_DATA = {
       skills: ["Applied Scripting", "Backend Integration", "File Systems"],
     },
   ],
+
+  learningFocus: {
+    title: "Backend, Cloud & Architecture Learning",
+    disclaimer:
+      "These are learning and practical-study areas, not claims of production-level experience.",
+    items: [
+      "Practised Node.js and Express.js backend development, API structuring, validation, authentication, refresh-token rotation, and RBAC.",
+      "Worked through PostgreSQL and Prisma ORM fundamentals, including schema modelling, relations, CRUD queries, transactions, and database constraints.",
+      "Studied Docker and Docker Compose workflows, Redis caching and TTL concepts, and asynchronous messaging concepts with Kafka and RabbitMQ.",
+      "Studied AWS cloud fundamentals, microservices concepts, system design trade-offs, scalability, and Generative AI integration patterns.",
+    ],
+  } as LearningFocus,
 };

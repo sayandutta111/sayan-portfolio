@@ -64,7 +64,7 @@ export default function Navbar({ onOpenResume }: NavbarProps) {
                 {PORTFOLIO_DATA.personal.name}
               </span>
               <span className="text-[10px] sm:text-[11px] font-mono text-slate-400 block mt-1 truncate">
-                MERN & Next.js Engineer
+                Full-Stack Developer
               </span>
             </div>
           </a>

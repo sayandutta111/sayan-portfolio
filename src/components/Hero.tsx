@@ -23,15 +23,15 @@ interface HeroProps {
 export default function Hero({ onOpenResume }: HeroProps) {
   const [copiedCode, setCopiedCode] = useState(false);
 
-  const snippet = `// Sayan Dutta — Fullstack Engineer
+  const snippet = `// Sayan Dutta — Full-Stack Developer
 export const engineer = {
   name: "Sayan Dutta",
   yearsExperience: 4,
-  core: ["Next.js", "React.js", "Node.js", "MongoDB", "TypeScript"],
-  state: ["Zustand", "Redux-Saga", "SWR"],
+  core: ["Next.js", "React.js", "Node.js", "Express.js", "MongoDB", "TypeScript"],
+  state: ["Zustand", "Redux-Saga", "SWR", "React Hook Form"],
   security: ["NextAuth", "JWT", "RBAC"],
-  currentStatus: "Ready for high-impact engineering",
-  build: () => "Scalable, resilient & blazing-fast applications"
+  exploring: ["PostgreSQL", "Prisma", "Docker", "Redis", "Kafka", "AWS"],
+  currentStatus: "Ready for Full-Stack & Backend-Focused Roles"
 };`;
 
   const copyCodeToClipboard = () => {
@@ -61,22 +61,22 @@ export const engineer = {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
-              <span className="leading-tight min-w-0">Open for MERN & Next.js Roles (Remote / Hybrid / On-site)</span>
+              <span className="leading-tight min-w-0">Open for Full-Stack &amp; Backend-Focused Roles (Remote / Hybrid / On-site)</span>
             </div>
 
             {/* Main Headline */}
             <h1 className="text-2xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.18] sm:leading-[1.14] mb-4 sm:mb-6 break-words max-w-full">
               Engineering Resilient{" "}
               <span className="text-gradient-cyan">
-                MERN & Next.js
+                Full-Stack &amp; MERN
               </span>{" "}
-              Enterprise Web Apps.
+              Web Applications.
             </h1>
 
             {/* Bio summary */}
             <p className="text-slate-300 text-xs sm:text-base lg:text-lg leading-relaxed max-w-2xl mb-6 sm:mb-8 break-words">
-              Hi, I&apos;m <strong className="text-white font-semibold">{PORTFOLIO_DATA.personal.name}</strong> — a full-stack engineer with{" "}
-              <span className="text-cyan-400 font-medium">4+ years of production experience</span> building scalable CRMs, real-time AI chat applications, high-performance dashboards, and secure role-based portals across React, Next.js, Node.js, and MongoDB.
+              Hi, I&apos;m <strong className="text-white font-semibold">{PORTFOLIO_DATA.personal.name}</strong> — a Full-Stack Developer with{" "}
+              <span className="text-cyan-400 font-medium">4+ years of experience</span> building enterprise CRMs, travel, healthcare, real-estate, and real-time productivity web apps across React.js, Next.js, Node.js, Express.js, and MongoDB—with practical study in PostgreSQL, Prisma, Docker, Redis, Kafka, AWS, and Generative AI.
             </p>
 
             {/* Primary Action Buttons */}

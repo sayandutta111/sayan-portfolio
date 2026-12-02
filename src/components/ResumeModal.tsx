@@ -82,7 +82,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 {PORTFOLIO_DATA.personal.name.toUpperCase()}
               </h2>
               <div className="text-cyan-400 font-mono text-xs sm:text-sm font-semibold mt-1">
-                MERN Stack Developer | React.js | Next.js | Node.js | Express.js | MongoDB | TypeScript
+                FULL-STACK DEVELOPER / BACKEND-FOCUSED ENGINEERING
               </div>
 
               <div className="flex flex-wrap items-center gap-x-3 sm:gap-x-4 gap-y-1 text-xs text-slate-400 font-mono mt-2 sm:mt-3">
@@ -120,7 +120,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Professional Summary
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              MERN Stack Developer with 4+ years of experience in web application development, with hands-on experience across React.js, Next.js, Node.js, Express.js, MongoDB, JavaScript, TypeScript, REST APIs, JWT authentication, CRUD workflows, state management, dynamic forms, dashboards, and responsive interfaces. Experienced in working across frontend and backend layers, integrating APIs, implementing authentication and role-based access, and building enterprise applications.
+              Full-Stack Developer with 4+ years of experience building web applications and business workflows across enterprise, travel, healthcare, real-estate, and productivity domains. Experienced in React.js, Next.js, JavaScript, Node.js, Express.js, MongoDB, REST API integration, authentication, and role-based access control. Also developing backend, cloud, and architecture skills through practical learning in PostgreSQL, Prisma ORM, Docker, Redis, Kafka, RabbitMQ, AWS, system design, microservices, and Generative AI.
             </p>
           </div>
 
@@ -131,24 +131,32 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
-                <strong className="text-white block mb-1">Backend & APIs:</strong>
-                <span className="text-slate-300">Node.js, Express.js, REST APIs, Next.js API Routes, JWT, NextAuth</span>
-              </div>
-              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
-                <strong className="text-white block mb-1">Database:</strong>
-                <span className="text-slate-300">MongoDB, Mongoose</span>
-              </div>
-              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
                 <strong className="text-white block mb-1">Frontend:</strong>
-                <span className="text-slate-300">React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Angular</span>
+                <span className="text-slate-300">React.js, Next.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, Angular</span>
               </div>
               <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
-                <strong className="text-white block mb-1">State & Forms:</strong>
-                <span className="text-slate-300">Zustand, Redux, Redux-Saga, React Hook Form, SWR, Axios, RxJS</span>
+                <strong className="text-white block mb-1">Backend:</strong>
+                <span className="text-slate-300">Node.js, Express.js, REST APIs, Next.js API Routes, JWT, NextAuth, RBAC</span>
+              </div>
+              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
+                <strong className="text-white block mb-1">Database &amp; ORM:</strong>
+                <span className="text-slate-300">MongoDB, Mongoose, PostgreSQL, SQL, Prisma ORM, schema modelling, relations, transactions</span>
+              </div>
+              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
+                <strong className="text-white block mb-1">Cloud &amp; DevOps:</strong>
+                <span className="text-slate-300">AWS fundamentals, Docker, Docker Compose, Git, GitHub, GitLab</span>
+              </div>
+              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
+                <strong className="text-white block mb-1">Caching &amp; Messaging:</strong>
+                <span className="text-slate-300">Redis fundamentals, Apache Kafka fundamentals, RabbitMQ fundamentals</span>
+              </div>
+              <div className="p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
+                <strong className="text-white block mb-1">Architecture &amp; AI:</strong>
+                <span className="text-slate-300">System design fundamentals, microservices concepts, API design, Generative AI concepts</span>
               </div>
               <div className="sm:col-span-2 p-2.5 rounded-lg bg-white/[0.02] border border-white/[0.05]">
-                <strong className="text-white block mb-1">Tools & Integrations:</strong>
-                <span className="text-slate-300">Git, GitHub, GitLab, Webpack, Razorpay, Zoom Video SDK, Google Analytics, Google Tag Manager</span>
+                <strong className="text-white block mb-1">State, Libraries &amp; Integrations:</strong>
+                <span className="text-slate-300">Zustand, Redux, Redux-Saga, React Hook Form, SWR, Axios, Webpack, RxJS, Razorpay, Zoom Video SDK, Google Analytics &amp; GTM</span>
               </div>
             </div>
           </div>
@@ -197,8 +205,13 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   </div>
 
                   <div>
-                    <strong className="text-white block">• Telehealth & Therapy Platform:</strong>
-                    Developed appointment scheduling, doctor/patient views, and integrated Razorpay payments and Zoom video calls with Google Analytics & GTM tracking.
+                    <strong className="text-white block">• Telehealth &amp; Therapy Platform (01/2023 – 09/2023):</strong>
+                    Developed appointment scheduling and admin, therapist, and therapy-seeker dashboards; integrated REST APIs, Razorpay payments, Zoom Video SDK, Google Analytics, and Google Tag Manager.
+                  </div>
+
+                  <div>
+                    <strong className="text-white block">• Travel, Tour &amp; Real-Estate Platforms (10/2023 – 09/2026):</strong>
+                    Built SSR trip exploration portals with lazy loading, travel booking platforms with modular form handling, and real-estate buying/selling/rental interfaces with REST API integrations.
                   </div>
                 </div>
               </div>
@@ -217,6 +230,21 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 </p>
               </div>
             </div>
+          </div>
+
+          {/* Backend, Cloud & Architecture Learning */}
+          <div>
+            <h3 className="text-xs font-bold font-mono uppercase tracking-wider text-cyan-400 mb-3 border-b border-white/[0.06] pb-1">
+              {PORTFOLIO_DATA.learningFocus.title}
+            </h3>
+            <ul className="text-xs space-y-1.5 text-slate-300 leading-relaxed">
+              {PORTFOLIO_DATA.learningFocus.items.map((item, idx) => (
+                <li key={idx}>• {item}</li>
+              ))}
+            </ul>
+            <p className="text-[11px] text-slate-400 italic mt-2">
+              {PORTFOLIO_DATA.learningFocus.disclaimer}
+            </p>
           </div>
 
           {/* Education & Certifications */}
