@@ -44,7 +44,7 @@ export default function ProjectsSection() {
               Featured Client & Enterprise Systems
             </h2>
             <p className="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
-              Production-grade web systems built across my 4+ years of professional engineering at Pixel Solutionz and Symlink Technologies.
+              Production-grade web systems and independent full-stack architectures built across my 4+ years of professional engineering at Pixel Solutionz and Symlink Technologies.
             </p>
           </div>
 
@@ -150,14 +150,27 @@ export default function ProjectsSection() {
               </div>
 
               {/* Card Footer / Deep Dive Button */}
-              <div className="p-4 sm:p-5 pt-0">
+              <div className="p-4 sm:p-5 pt-0 flex items-center gap-2">
                 <button
                   onClick={() => setActiveModalProject(project)}
-                  className="w-full min-h-[40px] py-2.5 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-cyan-500/40 text-xs font-semibold text-slate-200 hover:text-white flex items-center justify-center gap-2 transition-all cursor-pointer group/btn"
+                  className="flex-1 min-h-[40px] py-2.5 px-4 rounded-xl bg-white/[0.04] hover:bg-white/[0.08] border border-white/10 hover:border-cyan-500/40 text-xs font-semibold text-slate-200 hover:text-white flex items-center justify-center gap-2 transition-all cursor-pointer group/btn"
                 >
                   <span>View System Architecture</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-cyan-400 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                 </button>
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Open Live Demo"
+                    aria-label={`Open ${project.title} live demo`}
+                    className="min-h-[40px] px-3 py-2.5 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/35 border border-indigo-500/40 text-xs font-semibold text-indigo-300 hover:text-white flex items-center justify-center gap-1.5 transition-all shrink-0"
+                  >
+                    <span>Live</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                )}
               </div>
             </div>
           ))}
@@ -193,6 +206,32 @@ export default function ProjectsSection() {
                 <p className="text-sm text-slate-300 mt-1">
                   {activeModalProject.subtitle}
                 </p>
+                {(activeModalProject.liveUrl || activeModalProject.githubUrl) && (
+                  <div className="flex flex-wrap items-center gap-2.5 mt-3">
+                    {activeModalProject.liveUrl && (
+                      <a
+                        href={activeModalProject.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white transition-colors"
+                      >
+                        <span>Live Demo</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </a>
+                    )}
+                    {activeModalProject.githubUrl && (
+                      <a
+                        href={activeModalProject.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/15 text-xs font-semibold text-slate-200 transition-colors"
+                      >
+                        <span>GitHub Repo</span>
+                        <ArrowUpRight className="w-3.5 h-3.5 text-cyan-400" />
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
 
               {/* Image Preview Banner in Modal */}

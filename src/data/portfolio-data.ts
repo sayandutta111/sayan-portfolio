@@ -13,6 +13,8 @@ export interface Project {
   architecture: string[];
   metrics: { label: string; value: string }[];
   featured?: boolean;
+  liveUrl?: string;
+  githubUrl?: string;
 }
 
 export interface ExperienceItem {
@@ -121,6 +123,89 @@ export const PORTFOLIO_DATA = {
   ] as SkillCategory[],
 
   projects: [
+    {
+      id: "chatsphere",
+      title: "ChatSphere — Real-Time Messaging Platform",
+      subtitle: "Session-authenticated 1-on-1 & group chat with Socket.IO, Redis & MongoDB",
+      category: "AI & Real-Time",
+      period: "12/2026",
+      company: "Independent Project",
+      role: "Full-Stack Architect & Developer",
+      image: "/chatsphere-preview.png",
+      liveUrl: "https://chatsphere-silk-theta.vercel.app",
+      githubUrl: "https://github.com/sayandutta111/chatsphere",
+      tech: [
+        "Next.js 16",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "Node.js",
+        "Express 5",
+        "Socket.IO",
+        "MongoDB",
+        "Redis",
+        "Multer",
+      ],
+      summary:
+        "Engineered a full-stack real-time messaging platform featuring HTTP-only Redis session auth, direct & group conversations, multi-tab presence, typing indicators, read receipts, and file/image attachments.",
+      features: [
+        "Stateful HTTP-only cookie authentication via express-session + connect-redis shared with Socket.IO handshakes",
+        "Multi-tab online/offline presence tracking, throttled typing indicators, and delivery vs. read receipts",
+        "Group chats with admin-only member management, group renaming, soft message deletion, and paginated history",
+        "Image/PDF attachments via Multer with MIME/5MB validation, upload progress, and clickable toast notifications",
+      ],
+      architecture: [
+        "Dual-room Socket.IO broadcasting (conversation:<id> + personal user:<id>) for instant updates across active & background chats",
+        "MongoDB compound indexes and single-query $match/$group aggregation eliminating N+1 unread count queries",
+        "Modular 5-store Zustand state architecture with automatic reconnect catch-up and Vercel + Render Blueprint deployment",
+      ],
+      metrics: [
+        { label: "Auth Model", value: "Redis Session" },
+        { label: "E2E QA Suite", value: "10/10 Pass" },
+        { label: "Sync Latency", value: "Real-Time" },
+      ],
+      featured: true,
+    },
+    {
+      id: "ticketstream-mern",
+      title: "TicketStream — High-Throughput CSV Engine",
+      subtitle: "Streaming MERN pipeline ingesting and sorting 800,000+ tickets in ~3.26s",
+      category: "Enterprise & CRM",
+      period: "09/2026",
+      company: "Independent Project",
+      role: "Full-Stack MERN Developer",
+      image: "/ticketstream-preview.png",
+      tech: [
+        "MongoDB",
+        "Express.js",
+        "React 18",
+        "Node.js",
+        "Vite",
+        "Mongoose",
+        "Multer",
+        "SSE",
+        "CSV Streams",
+      ],
+      summary:
+        "Built a high-performance MERN stack ingestion and analytics engine capable of streaming, uniquely coding, sorting, and bulk-writing 800,000 ticket records under 100MB RAM with live SSE progress.",
+      features: [
+        "Streaming CSV ingestion pipeline using Node.js streams with pause/resume backpressure keeping memory under 100MB",
+        "Deterministic unique alphanumeric ticket code generator verified across 800,000 records with zero duplicate collisions",
+        "Live Server-Sent Events (SSE) streaming percentage progress, ingestion throughput (rec/s), and ETA to the React dashboard",
+        "Interactive paginated explorer with debounced search, priority/status filtering, and O(log N) sequence ordering",
+      ],
+      architecture: [
+        "Batched MongoDB bulkWrite (5,000 rows/batch, ordered: false) with compound indexing on sequenceIndex and ticketCode",
+        "Graceful duplicate key (11000) isolation and zero-config in-memory fallback when local MongoDB is inactive",
+        "Pure ES6+/JSX architecture using React 18 + Vite + Express + Axios with Multer CSV upload handling",
+      ],
+      metrics: [
+        { label: "Throughput", value: "245k+ rec/s" },
+        { label: "800k Ingest", value: "~3.26s" },
+        { label: "Peak RAM", value: "<100 MB" },
+      ],
+      featured: true,
+    },
     {
       id: "enterprise-crm",
       title: "Enterprise Multi-Module CRM",
